@@ -9,10 +9,10 @@ statechart:
 conformance_tests:
 - name: State child required
   reference: https://www.w3.org/TR/scxml/#scxml
-  description: |
+  description: >-
     A conformant Statechart MUST have at least one child state.
 
-  original_description: |
+  original_description: >-
     A conformant SCXML document must have at least one <state>, <parallel> or <final> child.
 
   is_conformant: false
@@ -32,10 +32,10 @@ statechart:
 initial_configuration_tests:
 - name: Enter the states of the 'initial' attribute
   reference: https://www.w3.org/TR/scxml/#scxml
-  description: |
+  description: >-
     At system initialization time, the Machine MUST enter the states specified by the 'initial' attribute, if it is present.
 
-  original_description: |
+  original_description: >-
     At system initialization time, the SCXML Processor must enter the states specified by the 'initial' attribute, if it is present.
 
   expected:
@@ -55,9 +55,9 @@ statechart:
 initial_configuration_tests:
 - name: Enter first state in document order
   reference: https://www.w3.org/TR/scxml/#scxml
-  description: |
+  description: >-
     At system initialization time if the 'initial' attribute is not present, the Machine MUST enter the first state in document order.
-  original_description: |
+  original_description: >-
     At system initialization time, ... if [the 'initial' attribute] is not present, the Processor must enter the first state in document order.
 
   expected:
@@ -76,10 +76,10 @@ statechart:
 initial_configuration_tests:
 - name: Stop running on top level final state
   reference: https://www.w3.org/TR/scxml/#scxml
-  description: |
+  description: >-
     The Machine MUST stop running when reaching a top level Final State.
 
-  original_description: |
+  original_description: >-
     The SCXML processor must terminate processing when the state machine reaches this state. See 3.7 <final> for details.
 
   expected:
