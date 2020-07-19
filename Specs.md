@@ -29,7 +29,7 @@ statechart:
   - id: greeting
   - id: error
 
-initial_configuration_tests:
+initial_tests:
 - name: Enter the states of the 'initial' attribute
   reference: https://www.w3.org/TR/scxml/#scxml
   description: >-
@@ -52,7 +52,7 @@ statechart:
   - id: greeting
   - id: error
 
-initial_configuration_tests:
+initial_tests:
 - name: Enter first state in document order
   reference: https://www.w3.org/TR/scxml/#scxml
   description: >-
@@ -73,7 +73,7 @@ statechart:
   - id: goodbye
     type: final
 
-initial_configuration_tests:
+initial_tests:
 - name: Stop running on top level final state
   reference: https://www.w3.org/TR/scxml/#scxml
   description: >-
