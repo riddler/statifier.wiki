@@ -6,7 +6,7 @@ Terminology and definitions used across the Statifier Project.
   * json
   * scxml
   * etc
-* **Interpreter** - something that can parse a `Defintion` into a `Schema`.
+* **Codec** - something that can parse a `Defintion` into a `Schema`.
 * **Schema** - a parsed and compiled `Defition` containing native structures to the implementing language.
 * **Machine** - a runnable rules engine given a `Schema`
 * **Configuration** - the set of currently active states of a `Machine`  
